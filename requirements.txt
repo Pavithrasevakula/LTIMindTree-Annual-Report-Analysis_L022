@@ -1,0 +1,10 @@
+numpy
+pandas
+pypdf2
+nltk
+textblob
+wordcloud
+matplotlib
+seaborn
+scikit-learn
+streamlit
